@@ -4,8 +4,8 @@
 
 | Task | Review |
 | --- | --- |
-| [Infrared object indicator](infrared-object-indicator/README.md) | Source reviewed |
-| [PIR occupancy indicator](pir-occupancy-indicator/README.md) | Source reviewed |
-| [Rain input indicator](rain-input-indicator/README.md) | Source reviewed |
+| [IR_SENSOR_iNTERFACING_WITH 8051](IR_SENSOR_iNTERFACING_WITH%208051/README.md) | Source reviewed |
+| [PIR Sensor](PIR%20Sensor/README.md) | Source reviewed |
+| [Rain_Sensor](Rain_Sensor/README.md) | Source reviewed |
 
 Each task includes the original firmware, project settings and a source-level review. Available schematics open in Proteus 8.
